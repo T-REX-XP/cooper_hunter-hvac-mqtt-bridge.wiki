@@ -4,4 +4,4 @@
 4. install sourcemap-rewind (https://www.npmjs.com/package/sourcemap-rewind):
    `sudo npm install sourcemap-rewind -g`
 5. Unpack sources using following command:
-` sourcemap-rewind -i ./app.0387d8b1f847aff7035f.js -o ./temp`
+`sourcemap-rewind -i ./app.0387d8b1f847aff7035f.js -o ./temp`
